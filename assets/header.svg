@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="KIVE">
+  <style>
+    .bounce { animation: bounce 2.6s ease-in-out infinite; }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      45%      { transform: translateY(-5px); }
+      70%      { transform: translateY(0); }
+    }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="300" rx="28" fill="#F5EEE8"/>
+
+  <!-- name -->
+  <text x="88" y="168" font-family="Pretendard, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="104" font-weight="800" letter-spacing="6" fill="#2A2422">KIVE</text>
+  <text x="92" y="216" font-family="Pretendard, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="20" font-weight="600" letter-spacing="5" fill="#9A8C84">DEVELOPER</text>
+  <rect x="92" y="240" width="40" height="4" rx="2" fill="#E5301F"/>
+
+  <!-- cream rosette, seen from above -->
+  <g fill="#EADFD6" transform="translate(0 5)">
+    <circle cx="1058.0" cy="160.0" r="22"/>
+    <circle cx="1046.9" cy="194.1" r="22"/>
+    <circle cx="1017.9" cy="215.2" r="22"/>
+    <circle cx="982.1" cy="215.2" r="22"/>
+    <circle cx="953.1" cy="194.1" r="22"/>
+    <circle cx="942.0" cy="160.0" r="22"/>
+    <circle cx="953.1" cy="125.9" r="22"/>
+    <circle cx="982.1" cy="104.8" r="22"/>
+    <circle cx="1017.9" cy="104.8" r="22"/>
+    <circle cx="1046.9" cy="125.9" r="22"/>
+    <circle cx="1000" cy="160" r="62"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="1058.0" cy="160.0" r="22"/>
+    <circle cx="1046.9" cy="194.1" r="22"/>
+    <circle cx="1017.9" cy="215.2" r="22"/>
+    <circle cx="982.1" cy="215.2" r="22"/>
+    <circle cx="953.1" cy="194.1" r="22"/>
+    <circle cx="942.0" cy="160.0" r="22"/>
+    <circle cx="953.1" cy="125.9" r="22"/>
+    <circle cx="982.1" cy="104.8" r="22"/>
+    <circle cx="1017.9" cy="104.8" r="22"/>
+    <circle cx="1046.9" cy="125.9" r="22"/>
+    <circle cx="1000" cy="160" r="62"/>
+  </g>
+  <circle cx="1000" cy="160" r="38" fill="none" stroke="#EADFD6" stroke-width="3"/>
+
+  <!-- cherry -->
+  <g class="bounce">
+    <path d="M 1006 142 C 1014 124 1030 110 1052 104" fill="none" stroke="#2A2422" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1000" cy="160" r="22" fill="#E5301F"/>
+    <circle cx="992" cy="152" r="4" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+</svg>
